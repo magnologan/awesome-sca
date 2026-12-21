@@ -38,6 +38,7 @@ Following repo contains a collection of SCA tools which can be used to analyze r
 * [Contrast Security](https://www.contrastsecurity.com/interactive-application-security-testing-iast) :copyright:
 * [Debricked](https://debricked.com) :copyright:
 * [Dependancy-Check](https://github.com/jeremylong/DependencyCheck) - OWASP Dependancy-check supports Java, .Net. Additional experimental support has been added for Ruby,Node.js,Python and Limited C/C++ build systems.(autoconf and cmake)
+* [Dependency Radar](https://github.com/phil-on1407/dependency-radar) - Local-first SCA for npm and Cargo that traces each vulnerable dependency copy back to the direct dependency you control. Apache-2.0.
 * [Flexera](https://www.flexera.com/products/software-composition-analysis) :copyright:
 * [nexB](https://www.nexb.com/) :copyright:
 * [OpenSCA](https://github.com/XmirrorSecurity/OpenSCA-cli) - Apache License 2.0, OpenSCA is intended for scanning the third-party component dependencies and vulnerabilities.
