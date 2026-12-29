@@ -90,6 +90,7 @@ Following repo contains a collection of SCA tools which can be used to analyze r
 
 ## Articles
 * [Choosing a tool to track and mitigate open source security vulnerabilities](https://www.oreilly.com/ideas/choosing-a-tool-to-track-and-mitigate-open-source-security-vulnerabilities)
+* [EU Cyber Resilience Act Templates, including SBOM Generation and Vulnerability Disclosure](https://cyberresilienceactdirectory.com/templates)
 
 
 
